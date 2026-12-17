@@ -1,0 +1,54 @@
+# dailyword — 오늘의 영단어·한자 학습 데이터
+
+`com.bhistudio.dailyword`(오늘의 영단어·한자) 앱이 하루 한 번 내려받는 **단어·한자 목록**입니다.
+사용자의 학습 기록(외운 항목·오답·점수·스트릭)은 여기에 없고 앱 기기 안에만 있습니다.
+
+```
+dailyword/daily-words.json   ← 사람이 고치는 원본(이 파일 하나)
+```
+
+- 앱 원격 주소: `https://raw.githubusercontent.com/bhistudio/app-data/main/dailyword/daily-words.json`
+- 앱 내장 사본(오프라인·폴백): `daily-word-android` 저장소의 `app/src/main/assets/daily-words.json`
+  (= dataVersion 1 시점의 이 파일과 같은 내용. 원격이 실패하면 이 값으로 버팁니다.)
+- 앱 코드: `daily-word-android` `develop` 브랜치의 `data/EntryRepository.kt`(받기) · `core/EntryDataParser.kt`(검증)
+
+## 고칠 때 지킬 것
+
+1. **`dataVersion` 을 1 올립니다.** 앱에 설치된 값보다 클 때만 적용됩니다(내리면 무시).
+2. **`schema` 는 정수 `1` 로 둡니다.** 앱이 아는 값보다 크면 파일 전체를 쓰지 않습니다.
+   구조 이름은 `schemaId`(`bhistudio.dailyword.entries.v1`)에 적습니다.
+3. **`minAppVersionCode`**: 앱 `versionCode` 가 이 값보다 작으면 받지 않습니다. (현재 1 = 모든 버전)
+4. **항목은 `id` 로 관리합니다.** 같은 `id`·같은 단어를 두 번 넣지 않습니다.
+   항목을 빼야 하면 삭제하지 않고 `enabled: false` 로 둡니다 — 사용자의 학습 기록이 `id` 를 참조하기 때문입니다.
+5. **`kind` 는 `WORD` / `HANJA`**, `course` 는 `courses[]` 의 `id` 와 맞춥니다
+   (`business`·`csat`·`daily` = 영단어, `hanja23` = 한자).
+6. **빈 값·깨진 글자(`?`, 치환 문자)를 넣지 않습니다.** 앱은 그런 항목을 조용히 걸러 내지만,
+   걸러진 만큼 학습량이 줄어듭니다.
+7. **코스마다 4개 이상** 항목을 유지합니다. 4지선다 보기를 만들 수 없으면 퀴즈에서 빠집니다.
+8. **512KB 이하**로 유지합니다. (현재 약 50KB)
+
+## 무엇이 들어 있나
+
+| 키 | 내용 |
+|---|---|
+| `courses` | 코스 목록(id·이름·kind·설명) |
+| `entries` | 학습 항목(단어·한자) 목록 |
+| `entries[].term` | 영단어 또는 한자 글자 |
+| `entries[].reading` | 발음기호(영단어) 또는 음(한자). TTS가 이 값을 읽습니다 |
+| `entries[].pos` | 품사(영단어) 또는 급수(한자, `2급`·`3급`) |
+| `entries[].meaning` | 뜻 |
+| `entries[].example` / `exampleKo` | 예문(한자는 그 한자가 든 한자어)과 해석. 빈칸 퀴즈가 이 예문을 씁니다 |
+| `entries[].synonyms` / `antonyms` | 유의어·반의어(한자는 유의·반대 한자) |
+| `entries[].enabled` | `false` 면 학습에서 빠지지만 기록은 남습니다 |
+
+## 안전장치
+
+- 앱은 하루 1회만 원격을 확인하고, 받은 파일의 `schema`·`minAppVersionCode`·중복을 검사해 쓸 만할 때만 저장합니다.
+- 다운로드·파싱에 실패하면 **내장값 또는 직전 정상본**으로 계속 학습합니다. 사용자에게 오류를 띄우지 않습니다.
+- 학습 기록은 원격 갱신으로 지워지지 않습니다.
+
+## 이력
+
+| dataVersion | 날짜 | 내용 |
+|---|---|---|
+| 1 | 2026-12-18 | 첫 배포. 영단어 78개(비즈니스·토익 34 / 수능 필수 24 / 일상 회화 20) + 한자 36자(2~3급). 앱 v1.0.0-test(versionCode 1)와 같은 내용을 내장 사본으로도 둠 |
