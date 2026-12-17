@@ -1,0 +1,2035 @@
+{
+  "schema": 1,
+  "schemaId": "bhistudio.dailyword.entries.v1",
+  "dataVersion": 1,
+  "minAppVersionCode": 1,
+  "publishedAt": "2026-12-18T05:40:00+09:00",
+  "courses": [
+    {
+      "id": "business",
+      "name": "비즈니스·토익",
+      "kind": "WORD",
+      "description": "회의·이메일·계약에서 자주 나오는 실무 단어"
+    },
+    {
+      "id": "csat",
+      "name": "수능 필수",
+      "kind": "WORD",
+      "description": "독해에 자주 나오는 추상 개념 어휘"
+    },
+    {
+      "id": "daily",
+      "name": "일상 회화",
+      "kind": "WORD",
+      "description": "하루 대화에서 바로 쓰는 생활 단어"
+    },
+    {
+      "id": "hanja23",
+      "name": "한자 2~3급",
+      "kind": "HANJA",
+      "description": "2~3급 빈출 한자와 그 한자어"
+    }
+  ],
+  "entries": [
+    {
+      "id": "w-biz-01",
+      "kind": "WORD",
+      "course": "business",
+      "term": "agenda",
+      "reading": "/əˈdʒendə/",
+      "pos": "명사",
+      "meaning": "의제, 안건",
+      "example": "Please check the agenda before the meeting.",
+      "exampleKo": "회의 전에 안건을 확인해 주세요.",
+      "synonyms": [
+        "schedule",
+        "program"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-02",
+      "kind": "WORD",
+      "course": "business",
+      "term": "negotiate",
+      "reading": "/nɪˈɡoʊʃieɪt/",
+      "pos": "동사",
+      "meaning": "협상하다",
+      "example": "We negotiated a better price with the supplier.",
+      "exampleKo": "우리는 공급업체와 더 나은 가격을 협상했다.",
+      "synonyms": [
+        "bargain",
+        "discuss"
+      ],
+      "antonyms": [
+        "dictate"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-03",
+      "kind": "WORD",
+      "course": "business",
+      "term": "invoice",
+      "reading": "/ˈɪnvɔɪs/",
+      "pos": "명사",
+      "meaning": "청구서, 송장",
+      "example": "The invoice must be paid within 30 days.",
+      "exampleKo": "청구서는 30일 안에 지급해야 한다.",
+      "synonyms": [
+        "bill",
+        "statement"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-04",
+      "kind": "WORD",
+      "course": "business",
+      "term": "deadline",
+      "reading": "/ˈdedlaɪn/",
+      "pos": "명사",
+      "meaning": "마감 기한",
+      "example": "The deadline for the report is Friday.",
+      "exampleKo": "보고서 마감은 금요일이다.",
+      "synonyms": [
+        "due date",
+        "time limit"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-05",
+      "kind": "WORD",
+      "course": "business",
+      "term": "revenue",
+      "reading": "/ˈrevənuː/",
+      "pos": "명사",
+      "meaning": "수익, 매출",
+      "example": "Revenue grew by ten percent this year.",
+      "exampleKo": "올해 매출이 10퍼센트 늘었다.",
+      "synonyms": [
+        "income",
+        "earnings"
+      ],
+      "antonyms": [
+        "expense"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-06",
+      "kind": "WORD",
+      "course": "business",
+      "term": "reimburse",
+      "reading": "/ˌriːɪmˈbɜːrs/",
+      "pos": "동사",
+      "meaning": "환급하다, 상환하다",
+      "example": "The company will reimburse your travel costs.",
+      "exampleKo": "회사가 출장 경비를 환급해 줄 것이다.",
+      "synonyms": [
+        "refund",
+        "repay"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-07",
+      "kind": "WORD",
+      "course": "business",
+      "term": "itinerary",
+      "reading": "/aɪˈtɪnəreri/",
+      "pos": "명사",
+      "meaning": "여행 일정표",
+      "example": "Her itinerary includes three cities in five days.",
+      "exampleKo": "그녀의 일정표에는 5일 동안 세 도시가 들어 있다.",
+      "synonyms": [
+        "travel plan",
+        "schedule"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-08",
+      "kind": "WORD",
+      "course": "business",
+      "term": "comply",
+      "reading": "/kəmˈplaɪ/",
+      "pos": "동사",
+      "meaning": "따르다, 준수하다",
+      "example": "All staff must comply with the safety rules.",
+      "exampleKo": "모든 직원은 안전 규칙을 준수해야 한다.",
+      "synonyms": [
+        "obey",
+        "follow"
+      ],
+      "antonyms": [
+        "violate"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-09",
+      "kind": "WORD",
+      "course": "business",
+      "term": "applicant",
+      "reading": "/ˈæplɪkənt/",
+      "pos": "명사",
+      "meaning": "지원자",
+      "example": "Each applicant will be interviewed separately.",
+      "exampleKo": "지원자마다 따로 면접을 본다.",
+      "synonyms": [
+        "candidate",
+        "job seeker"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-10",
+      "kind": "WORD",
+      "course": "business",
+      "term": "submit",
+      "reading": "/səbˈmɪt/",
+      "pos": "동사",
+      "meaning": "제출하다",
+      "example": "Submit the form by Monday morning.",
+      "exampleKo": "월요일 아침까지 서식을 제출하세요.",
+      "synonyms": [
+        "hand in",
+        "file"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-11",
+      "kind": "WORD",
+      "course": "business",
+      "term": "warranty",
+      "reading": "/ˈwɔːrənti/",
+      "pos": "명사",
+      "meaning": "품질 보증(서)",
+      "example": "The laptop comes with a two-year warranty.",
+      "exampleKo": "그 노트북에는 2년 품질 보증이 붙어 있다.",
+      "synonyms": [
+        "guarantee"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-12",
+      "kind": "WORD",
+      "course": "business",
+      "term": "inventory",
+      "reading": "/ˈɪnvəntɔːri/",
+      "pos": "명사",
+      "meaning": "재고(목록)",
+      "example": "We check the inventory at the end of each month.",
+      "exampleKo": "우리는 매달 말에 재고를 확인한다.",
+      "synonyms": [
+        "stock",
+        "supply"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-13",
+      "kind": "WORD",
+      "course": "business",
+      "term": "appoint",
+      "reading": "/əˈpɔɪnt/",
+      "pos": "동사",
+      "meaning": "임명하다",
+      "example": "The board appointed a new director.",
+      "exampleKo": "이사회는 새 이사를 임명했다.",
+      "synonyms": [
+        "assign",
+        "designate"
+      ],
+      "antonyms": [
+        "dismiss"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-14",
+      "kind": "WORD",
+      "course": "business",
+      "term": "tentative",
+      "reading": "/ˈtentətɪv/",
+      "pos": "형용사",
+      "meaning": "잠정적인, 임시의",
+      "example": "We made a tentative plan for next quarter.",
+      "exampleKo": "우리는 다음 분기에 대한 잠정 계획을 세웠다.",
+      "synonyms": [
+        "provisional",
+        "preliminary"
+      ],
+      "antonyms": [
+        "definite"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-15",
+      "kind": "WORD",
+      "course": "business",
+      "term": "expansion",
+      "reading": "/ɪkˈspænʃn/",
+      "pos": "명사",
+      "meaning": "확장, 확대",
+      "example": "The company announced its expansion into Asia.",
+      "exampleKo": "회사는 아시아로의 확장을 발표했다.",
+      "synonyms": [
+        "growth",
+        "enlargement"
+      ],
+      "antonyms": [
+        "reduction"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-16",
+      "kind": "WORD",
+      "course": "business",
+      "term": "refurbish",
+      "reading": "/ˌriːˈfɜːrbɪʃ/",
+      "pos": "동사",
+      "meaning": "(건물을) 보수하다",
+      "example": "The lobby will be refurbished next month.",
+      "exampleKo": "로비는 다음 달에 보수 공사를 한다.",
+      "synonyms": [
+        "renovate",
+        "remodel"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-17",
+      "kind": "WORD",
+      "course": "business",
+      "term": "proficiency",
+      "reading": "/prəˈfɪʃnsi/",
+      "pos": "명사",
+      "meaning": "숙련도, 능숙함",
+      "example": "The job requires proficiency in English.",
+      "exampleKo": "그 일에는 영어 숙련도가 필요하다.",
+      "synonyms": [
+        "skill",
+        "fluency"
+      ],
+      "antonyms": [
+        "inexperience"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-18",
+      "kind": "WORD",
+      "course": "business",
+      "term": "discrepancy",
+      "reading": "/dɪsˈkrepənsi/",
+      "pos": "명사",
+      "meaning": "불일치, 차이",
+      "example": "There is a discrepancy between the two totals.",
+      "exampleKo": "두 합계 사이에 불일치가 있다.",
+      "synonyms": [
+        "mismatch",
+        "difference"
+      ],
+      "antonyms": [
+        "agreement"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-19",
+      "kind": "WORD",
+      "course": "business",
+      "term": "expedite",
+      "reading": "/ˈekspədaɪt/",
+      "pos": "동사",
+      "meaning": "신속히 처리하다",
+      "example": "Please expedite the delivery if possible.",
+      "exampleKo": "가능하면 배송을 신속히 처리해 주세요.",
+      "synonyms": [
+        "hasten",
+        "speed up"
+      ],
+      "antonyms": [
+        "delay"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-20",
+      "kind": "WORD",
+      "course": "business",
+      "term": "consecutive",
+      "reading": "/kənˈsekjətɪv/",
+      "pos": "형용사",
+      "meaning": "연속적인",
+      "example": "Sales rose for three consecutive months.",
+      "exampleKo": "매출이 석 달 연속 올랐다.",
+      "synonyms": [
+        "successive",
+        "straight"
+      ],
+      "antonyms": [
+        "intermittent"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-21",
+      "kind": "WORD",
+      "course": "business",
+      "term": "mandatory",
+      "reading": "/ˈmændətɔːri/",
+      "pos": "형용사",
+      "meaning": "의무적인, 필수의",
+      "example": "Safety training is mandatory for all workers.",
+      "exampleKo": "안전 교육은 모든 근로자에게 의무적이다.",
+      "synonyms": [
+        "required",
+        "compulsory"
+      ],
+      "antonyms": [
+        "optional"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-22",
+      "kind": "WORD",
+      "course": "business",
+      "term": "comprehensive",
+      "reading": "/ˌkɑːmprɪˈhensɪv/",
+      "pos": "형용사",
+      "meaning": "포괄적인",
+      "example": "The report gives a comprehensive view of the market.",
+      "exampleKo": "그 보고서는 시장을 포괄적으로 보여 준다.",
+      "synonyms": [
+        "thorough",
+        "complete"
+      ],
+      "antonyms": [
+        "partial"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-23",
+      "kind": "WORD",
+      "course": "business",
+      "term": "allocate",
+      "reading": "/ˈæləkeɪt/",
+      "pos": "동사",
+      "meaning": "배분하다, 할당하다",
+      "example": "The manager allocated the budget by team.",
+      "exampleKo": "관리자는 예산을 팀별로 배분했다.",
+      "synonyms": [
+        "distribute",
+        "assign"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-24",
+      "kind": "WORD",
+      "course": "business",
+      "term": "renovation",
+      "reading": "/ˌrenəˈveɪʃn/",
+      "pos": "명사",
+      "meaning": "보수 공사, 개조",
+      "example": "The store is closed for renovation.",
+      "exampleKo": "그 매장은 보수 공사로 문을 닫았다.",
+      "synonyms": [
+        "remodeling",
+        "restoration"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-25",
+      "kind": "WORD",
+      "course": "business",
+      "term": "supervisor",
+      "reading": "/ˈsuːpərvaɪzər/",
+      "pos": "명사",
+      "meaning": "상사, 감독관",
+      "example": "Ask your supervisor before you leave early.",
+      "exampleKo": "일찍 퇴근하려면 상사에게 먼저 물어보세요.",
+      "synonyms": [
+        "manager",
+        "boss"
+      ],
+      "antonyms": [
+        "subordinate"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-26",
+      "kind": "WORD",
+      "course": "business",
+      "term": "venue",
+      "reading": "/ˈvenjuː/",
+      "pos": "명사",
+      "meaning": "(행사) 장소",
+      "example": "We changed the venue of the seminar.",
+      "exampleKo": "우리는 세미나 장소를 바꿨다.",
+      "synonyms": [
+        "site",
+        "location"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-27",
+      "kind": "WORD",
+      "course": "business",
+      "term": "duplicate",
+      "reading": "/ˈduːplɪkeɪt/",
+      "pos": "동사",
+      "meaning": "복제하다, 복사하다",
+      "example": "Do not duplicate the key without permission.",
+      "exampleKo": "허락 없이 열쇠를 복제하지 마세요.",
+      "synonyms": [
+        "copy",
+        "reproduce"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-28",
+      "kind": "WORD",
+      "course": "business",
+      "term": "facilitate",
+      "reading": "/fəˈsɪlɪteɪt/",
+      "pos": "동사",
+      "meaning": "촉진하다, 쉽게 하다",
+      "example": "The new app facilitates remote work.",
+      "exampleKo": "새 앱은 재택근무를 수월하게 해 준다.",
+      "synonyms": [
+        "assist",
+        "ease"
+      ],
+      "antonyms": [
+        "hinder"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-29",
+      "kind": "WORD",
+      "course": "business",
+      "term": "incentive",
+      "reading": "/ɪnˈsentɪv/",
+      "pos": "명사",
+      "meaning": "장려금, 유인",
+      "example": "The bonus is an incentive to work harder.",
+      "exampleKo": "보너스는 더 열심히 일하게 하는 유인이다.",
+      "synonyms": [
+        "motivation",
+        "reward"
+      ],
+      "antonyms": [
+        "penalty"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-30",
+      "kind": "WORD",
+      "course": "business",
+      "term": "postpone",
+      "reading": "/poʊˈspoʊn/",
+      "pos": "동사",
+      "meaning": "연기하다",
+      "example": "They postponed the launch to March.",
+      "exampleKo": "그들은 출시를 3월로 연기했다.",
+      "synonyms": [
+        "delay",
+        "defer"
+      ],
+      "antonyms": [
+        "advance"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-31",
+      "kind": "WORD",
+      "course": "business",
+      "term": "quarterly",
+      "reading": "/ˈkwɔːrtərli/",
+      "pos": "형용사",
+      "meaning": "분기별의",
+      "example": "We hold a quarterly review meeting.",
+      "exampleKo": "우리는 분기별 검토 회의를 연다.",
+      "synonyms": [
+        "periodic"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-32",
+      "kind": "WORD",
+      "course": "business",
+      "term": "audit",
+      "reading": "/ˈɔːdɪt/",
+      "pos": "명사",
+      "meaning": "회계 감사",
+      "example": "The audit found no serious problems.",
+      "exampleKo": "감사에서는 심각한 문제가 발견되지 않았다.",
+      "synonyms": [
+        "inspection",
+        "review"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-33",
+      "kind": "WORD",
+      "course": "business",
+      "term": "brochure",
+      "reading": "/broʊˈʃʊr/",
+      "pos": "명사",
+      "meaning": "안내 책자",
+      "example": "The brochure explains the new service.",
+      "exampleKo": "그 책자가 새 서비스를 설명한다.",
+      "synonyms": [
+        "pamphlet",
+        "leaflet"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-biz-34",
+      "kind": "WORD",
+      "course": "business",
+      "term": "accessible",
+      "reading": "/əkˈsesəbl/",
+      "pos": "형용사",
+      "meaning": "접근하기 쉬운, 이용 가능한",
+      "example": "The office is accessible by subway.",
+      "exampleKo": "그 사무실은 지하철로 가기 쉽다.",
+      "synonyms": [
+        "approachable",
+        "available"
+      ],
+      "antonyms": [
+        "inaccessible"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-01",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "acquire",
+      "reading": "/əˈkwaɪər/",
+      "pos": "동사",
+      "meaning": "습득하다, 얻다",
+      "example": "Children acquire language through play.",
+      "exampleKo": "아이들은 놀이를 통해 언어를 습득한다.",
+      "synonyms": [
+        "obtain",
+        "gain"
+      ],
+      "antonyms": [
+        "lose"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-02",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "ambiguous",
+      "reading": "/æmˈbɪɡjuəs/",
+      "pos": "형용사",
+      "meaning": "애매한, 모호한",
+      "example": "His answer was ambiguous and confusing.",
+      "exampleKo": "그의 대답은 애매해서 혼란스러웠다.",
+      "synonyms": [
+        "unclear",
+        "vague"
+      ],
+      "antonyms": [
+        "clear"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-03",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "anticipate",
+      "reading": "/ænˈtɪsɪpeɪt/",
+      "pos": "동사",
+      "meaning": "예상하다",
+      "example": "We anticipate a rise in demand.",
+      "exampleKo": "우리는 수요가 늘어날 것으로 예상한다.",
+      "synonyms": [
+        "expect",
+        "predict"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-04",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "arbitrary",
+      "reading": "/ˈɑːrbɪtreri/",
+      "pos": "형용사",
+      "meaning": "임의의, 자의적인",
+      "example": "The decision seemed arbitrary to the students.",
+      "exampleKo": "그 결정은 학생들에게 자의적으로 보였다.",
+      "synonyms": [
+        "random",
+        "unreasoned"
+      ],
+      "antonyms": [
+        "reasonable"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-05",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "assess",
+      "reading": "/əˈses/",
+      "pos": "동사",
+      "meaning": "평가하다",
+      "example": "Teachers assess students' progress each term.",
+      "exampleKo": "교사는 학기마다 학생의 진도를 평가한다.",
+      "synonyms": [
+        "evaluate",
+        "judge"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-06",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "coherent",
+      "reading": "/koʊˈhɪrənt/",
+      "pos": "형용사",
+      "meaning": "일관성 있는",
+      "example": "She gave a coherent explanation.",
+      "exampleKo": "그녀는 일관성 있는 설명을 했다.",
+      "synonyms": [
+        "logical",
+        "consistent"
+      ],
+      "antonyms": [
+        "confused"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-07",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "compensate",
+      "reading": "/ˈkɑːmpenseɪt/",
+      "pos": "동사",
+      "meaning": "보상하다",
+      "example": "Nothing can compensate for lost time.",
+      "exampleKo": "잃은 시간은 무엇으로도 보상할 수 없다.",
+      "synonyms": [
+        "make up for",
+        "repay"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-08",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "conspicuous",
+      "reading": "/kənˈspɪkjuəs/",
+      "pos": "형용사",
+      "meaning": "눈에 띄는",
+      "example": "The red car was conspicuous in the lot.",
+      "exampleKo": "그 빨간 차는 주차장에서 눈에 띄었다.",
+      "synonyms": [
+        "noticeable",
+        "obvious"
+      ],
+      "antonyms": [
+        "hidden"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-09",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "deteriorate",
+      "reading": "/dɪˈtɪriəreɪt/",
+      "pos": "동사",
+      "meaning": "악화되다",
+      "example": "His health deteriorated over the winter.",
+      "exampleKo": "그의 건강은 겨울 동안 악화되었다.",
+      "synonyms": [
+        "worsen",
+        "decline"
+      ],
+      "antonyms": [
+        "improve"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-10",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "diminish",
+      "reading": "/dɪˈmɪnɪʃ/",
+      "pos": "동사",
+      "meaning": "줄어들다",
+      "example": "The noise diminished as the train left.",
+      "exampleKo": "기차가 떠나자 소음이 줄었다.",
+      "synonyms": [
+        "decrease",
+        "lessen"
+      ],
+      "antonyms": [
+        "increase"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-11",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "elaborate",
+      "reading": "/ɪˈlæbərət/",
+      "pos": "형용사",
+      "meaning": "정교한, 정성 들인",
+      "example": "They planned an elaborate ceremony.",
+      "exampleKo": "그들은 정교한 의식을 준비했다.",
+      "synonyms": [
+        "detailed",
+        "complex"
+      ],
+      "antonyms": [
+        "simple"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-12",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "endure",
+      "reading": "/ɪnˈdʊr/",
+      "pos": "동사",
+      "meaning": "견디다",
+      "example": "The team endured months of criticism.",
+      "exampleKo": "그 팀은 몇 달간의 비판을 견뎠다.",
+      "synonyms": [
+        "withstand",
+        "bear"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-13",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "equivalent",
+      "reading": "/ɪˈkwɪvələnt/",
+      "pos": "형용사",
+      "meaning": "동등한, 같은",
+      "example": "One mile is equivalent to 1.6 kilometers.",
+      "exampleKo": "1마일은 1.6킬로미터와 같다.",
+      "synonyms": [
+        "equal",
+        "comparable"
+      ],
+      "antonyms": [
+        "different"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-14",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "feasible",
+      "reading": "/ˈfiːzəbl/",
+      "pos": "형용사",
+      "meaning": "실행 가능한",
+      "example": "The plan is feasible within our budget.",
+      "exampleKo": "그 계획은 우리 예산 안에서 실행 가능하다.",
+      "synonyms": [
+        "possible",
+        "workable"
+      ],
+      "antonyms": [
+        "impossible"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-15",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "hypothesis",
+      "reading": "/haɪˈpɑːθəsɪs/",
+      "pos": "명사",
+      "meaning": "가설",
+      "example": "The experiment supported her hypothesis.",
+      "exampleKo": "그 실험은 그녀의 가설을 뒷받침했다.",
+      "synonyms": [
+        "theory",
+        "assumption"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-16",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "inevitable",
+      "reading": "/ɪnˈevɪtəbl/",
+      "pos": "형용사",
+      "meaning": "불가피한",
+      "example": "Change is inevitable in every field.",
+      "exampleKo": "모든 분야에서 변화는 불가피하다.",
+      "synonyms": [
+        "unavoidable",
+        "certain"
+      ],
+      "antonyms": [
+        "avoidable"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-17",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "intrinsic",
+      "reading": "/ɪnˈtrɪnzɪk/",
+      "pos": "형용사",
+      "meaning": "내재적인",
+      "example": "Reading has intrinsic value beyond grades.",
+      "exampleKo": "읽기는 성적을 넘어선 내재적 가치가 있다.",
+      "synonyms": [
+        "inherent",
+        "innate"
+      ],
+      "antonyms": [
+        "extrinsic"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-18",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "perceive",
+      "reading": "/pərˈsiːv/",
+      "pos": "동사",
+      "meaning": "인지하다, 여기다",
+      "example": "People perceive silence as agreement.",
+      "exampleKo": "사람들은 침묵을 동의로 여긴다.",
+      "synonyms": [
+        "notice",
+        "regard"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-19",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "persist",
+      "reading": "/pərˈsɪst/",
+      "pos": "동사",
+      "meaning": "지속되다, 고집하다",
+      "example": "The problem persists despite the fix.",
+      "exampleKo": "수정에도 문제가 계속된다.",
+      "synonyms": [
+        "continue",
+        "persevere"
+      ],
+      "antonyms": [
+        "stop"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-20",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "profound",
+      "reading": "/prəˈfaʊnd/",
+      "pos": "형용사",
+      "meaning": "심오한, 깊은",
+      "example": "The book had a profound effect on me.",
+      "exampleKo": "그 책은 나에게 깊은 영향을 주었다.",
+      "synonyms": [
+        "deep",
+        "intense"
+      ],
+      "antonyms": [
+        "shallow"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-21",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "reluctant",
+      "reading": "/rɪˈlʌktənt/",
+      "pos": "형용사",
+      "meaning": "꺼리는, 내키지 않는",
+      "example": "He was reluctant to speak in public.",
+      "exampleKo": "그는 사람들 앞에서 말하기를 꺼렸다.",
+      "synonyms": [
+        "unwilling",
+        "hesitant"
+      ],
+      "antonyms": [
+        "eager"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-22",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "retain",
+      "reading": "/rɪˈteɪn/",
+      "pos": "동사",
+      "meaning": "유지하다, 보유하다",
+      "example": "The museum retains its original design.",
+      "exampleKo": "그 박물관은 원래 설계를 유지하고 있다.",
+      "synonyms": [
+        "keep",
+        "preserve"
+      ],
+      "antonyms": [
+        "lose"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-23",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "sustain",
+      "reading": "/səˈsteɪn/",
+      "pos": "동사",
+      "meaning": "유지하다, 지탱하다",
+      "example": "The soil cannot sustain heavy crops.",
+      "exampleKo": "그 흙은 많은 작물을 지탱하지 못한다.",
+      "synonyms": [
+        "maintain",
+        "support"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-csat-24",
+      "kind": "WORD",
+      "course": "csat",
+      "term": "vulnerable",
+      "reading": "/ˈvʌlnərəbl/",
+      "pos": "형용사",
+      "meaning": "취약한, 상처받기 쉬운",
+      "example": "Young trees are vulnerable to frost.",
+      "exampleKo": "어린 나무는 서리에 취약하다.",
+      "synonyms": [
+        "weak",
+        "exposed"
+      ],
+      "antonyms": [
+        "protected"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-01",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "borrow",
+      "reading": "/ˈbɑːroʊ/",
+      "pos": "동사",
+      "meaning": "빌리다",
+      "example": "Can I borrow your charger for a minute?",
+      "exampleKo": "충전기 잠깐 빌려도 될까요?",
+      "synonyms": [
+        "use for a while"
+      ],
+      "antonyms": [
+        "lend"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-02",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "convenient",
+      "reading": "/kənˈviːniənt/",
+      "pos": "형용사",
+      "meaning": "편리한, 형편에 맞는",
+      "example": "Is nine o'clock convenient for you?",
+      "exampleKo": "9시가 괜찮으세요?",
+      "synonyms": [
+        "handy",
+        "suitable"
+      ],
+      "antonyms": [
+        "inconvenient"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-03",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "crowded",
+      "reading": "/ˈkraʊdɪd/",
+      "pos": "형용사",
+      "meaning": "붐비는",
+      "example": "The bus is always crowded in the morning.",
+      "exampleKo": "아침에는 버스가 늘 붐빈다.",
+      "synonyms": [
+        "packed",
+        "busy"
+      ],
+      "antonyms": [
+        "empty"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-04",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "delicious",
+      "reading": "/dɪˈlɪʃəs/",
+      "pos": "형용사",
+      "meaning": "맛있는",
+      "example": "This soup is really delicious.",
+      "exampleKo": "이 수프는 정말 맛있다.",
+      "synonyms": [
+        "tasty",
+        "yummy"
+      ],
+      "antonyms": [
+        "tasteless"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-05",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "exhausted",
+      "reading": "/ɪɡˈzɔːstɪd/",
+      "pos": "형용사",
+      "meaning": "몹시 지친",
+      "example": "I was exhausted after the hike.",
+      "exampleKo": "등산하고 나서 몹시 지쳤다.",
+      "synonyms": [
+        "tired",
+        "worn out"
+      ],
+      "antonyms": [
+        "energetic"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-06",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "groceries",
+      "reading": "/ˈɡroʊsəriz/",
+      "pos": "명사",
+      "meaning": "식료품",
+      "example": "I need to buy groceries on the way home.",
+      "exampleKo": "집에 가는 길에 식료품을 사야 한다.",
+      "synonyms": [
+        "food supplies",
+        "shopping"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-07",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "hesitate",
+      "reading": "/ˈhezɪteɪt/",
+      "pos": "동사",
+      "meaning": "망설이다",
+      "example": "Don't hesitate to ask me anything.",
+      "exampleKo": "무엇이든 망설이지 말고 물어보세요.",
+      "synonyms": [
+        "pause",
+        "waver"
+      ],
+      "antonyms": [
+        "decide"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-08",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "jealous",
+      "reading": "/ˈdʒeləs/",
+      "pos": "형용사",
+      "meaning": "부러워하는, 질투하는",
+      "example": "I'm jealous of your weekend trip.",
+      "exampleKo": "네 주말 여행이 부럽다.",
+      "synonyms": [
+        "envious",
+        "covetous"
+      ],
+      "antonyms": [
+        "content"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-09",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "leftovers",
+      "reading": "/ˈleftoʊvərz/",
+      "pos": "명사",
+      "meaning": "남은 음식",
+      "example": "We had leftovers for lunch.",
+      "exampleKo": "점심으로 남은 음식을 먹었다.",
+      "synonyms": [
+        "remaining food",
+        "remains"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-10",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "nearby",
+      "reading": "/ˌnɪrˈbaɪ/",
+      "pos": "형용사",
+      "meaning": "근처의",
+      "example": "Is there a pharmacy nearby?",
+      "exampleKo": "근처에 약국이 있나요?",
+      "synonyms": [
+        "close",
+        "near"
+      ],
+      "antonyms": [
+        "distant"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-11",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "overdue",
+      "reading": "/ˌoʊvərˈduː/",
+      "pos": "형용사",
+      "meaning": "기한이 지난",
+      "example": "My library book is overdue.",
+      "exampleKo": "내가 빌린 도서관 책은 반납 기한이 지났다.",
+      "synonyms": [
+        "late",
+        "delayed"
+      ],
+      "antonyms": [
+        "punctual"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-12",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "pharmacy",
+      "reading": "/ˈfɑːrməsi/",
+      "pos": "명사",
+      "meaning": "약국",
+      "example": "The pharmacy closes at nine.",
+      "exampleKo": "그 약국은 9시에 문을 닫는다.",
+      "synonyms": [
+        "drugstore"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-13",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "recommend",
+      "reading": "/ˌrekəˈmend/",
+      "pos": "동사",
+      "meaning": "추천하다",
+      "example": "Can you recommend a good restaurant?",
+      "exampleKo": "좋은 식당을 추천해 줄래?",
+      "synonyms": [
+        "suggest",
+        "advise"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-14",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "refund",
+      "reading": "/ˈriːfʌnd/",
+      "pos": "명사",
+      "meaning": "환불(금)",
+      "example": "I asked for a refund on the shoes.",
+      "exampleKo": "그 신발 환불을 요청했다.",
+      "synonyms": [
+        "repayment",
+        "money back"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-15",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "schedule",
+      "reading": "/ˈskedʒuːl/",
+      "pos": "동사",
+      "meaning": "일정을 잡다",
+      "example": "Let's schedule a call for tomorrow.",
+      "exampleKo": "내일 통화 일정을 잡자.",
+      "synonyms": [
+        "arrange",
+        "plan"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-16",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "suburb",
+      "reading": "/ˈsʌbɜːrb/",
+      "pos": "명사",
+      "meaning": "교외",
+      "example": "They moved to a quiet suburb.",
+      "exampleKo": "그들은 조용한 교외로 이사했다.",
+      "synonyms": [
+        "outskirts"
+      ],
+      "antonyms": [
+        "city center"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "w-day-17",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "traffic",
+      "reading": "/ˈtræfɪk/",
+      "pos": "명사",
+      "meaning": "교통(량), 차량",
+      "example": "Traffic was heavy this morning.",
+      "exampleKo": "오늘 아침에는 교통이 혼잡했다.",
+      "synonyms": [
+        "vehicles",
+        "congestion"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-18",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "umbrella",
+      "reading": "/ʌmˈbrelə/",
+      "pos": "명사",
+      "meaning": "우산",
+      "example": "Take an umbrella; it may rain.",
+      "exampleKo": "비가 올 수 있으니 우산을 챙겨.",
+      "synonyms": [
+        "parasol"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-19",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "voucher",
+      "reading": "/ˈvaʊtʃər/",
+      "pos": "명사",
+      "meaning": "상품권, 이용권",
+      "example": "I paid with a gift voucher.",
+      "exampleKo": "상품권으로 계산했다.",
+      "synonyms": [
+        "coupon",
+        "ticket"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "w-day-20",
+      "kind": "WORD",
+      "course": "daily",
+      "term": "work out",
+      "reading": "/wɜːrk aʊt/",
+      "pos": "동사",
+      "meaning": "운동하다",
+      "example": "I work out three times a week.",
+      "exampleKo": "나는 일주일에 세 번 운동한다.",
+      "synonyms": [
+        "exercise",
+        "train"
+      ],
+      "antonyms": [
+        "rest"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-01",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "勤",
+      "reading": "근",
+      "pos": "2급",
+      "meaning": "부지런할",
+      "example": "勤勉 (근면) — 부지런히 힘씀",
+      "exampleKo": "부지런하고 성실하게 일함",
+      "synonyms": [
+        "勉"
+      ],
+      "antonyms": [
+        "怠"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-02",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "勉",
+      "reading": "면",
+      "pos": "2급",
+      "meaning": "힘쓸",
+      "example": "勉學 (면학) — 학문에 힘씀",
+      "exampleKo": "배움에 힘을 쏟음",
+      "synonyms": [
+        "勤"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-03",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "誠",
+      "reading": "성",
+      "pos": "2급",
+      "meaning": "정성",
+      "example": "誠實 (성실) — 정성스럽고 참됨",
+      "exampleKo": "한결같이 정성을 다함",
+      "synonyms": [
+        "實"
+      ],
+      "antonyms": [
+        "僞"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-04",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "實",
+      "reading": "실",
+      "pos": "2급",
+      "meaning": "열매, 참",
+      "example": "現實 (현실) — 지금 실제로 있는 모습",
+      "exampleKo": "꾸밈없이 실제로 있는 상태",
+      "synonyms": [
+        "眞"
+      ],
+      "antonyms": [
+        "虛"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-05",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "努",
+      "reading": "노",
+      "pos": "2급",
+      "meaning": "힘쓸",
+      "example": "努力 (노력) — 목표를 위해 힘씀",
+      "exampleKo": "목표를 이루려고 애씀",
+      "synonyms": [
+        "勉"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-06",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "力",
+      "reading": "력",
+      "pos": "2급",
+      "meaning": "힘",
+      "example": "能力 (능력) — 일을 해내는 힘",
+      "exampleKo": "어떤 일을 해낼 수 있는 힘",
+      "synonyms": [
+        "勢"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-07",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "成",
+      "reading": "성",
+      "pos": "2급",
+      "meaning": "이룰",
+      "example": "成功 (성공) — 목적을 이룸",
+      "exampleKo": "바라던 일을 이룸",
+      "synonyms": [
+        "就"
+      ],
+      "antonyms": [
+        "敗"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-08",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "功",
+      "reading": "공",
+      "pos": "2급",
+      "meaning": "공(적)",
+      "example": "功勞 (공로) — 세운 공과 수고",
+      "exampleKo": "일에 힘쓴 공적과 수고",
+      "synonyms": [
+        "績"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-09",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "斷",
+      "reading": "단",
+      "pos": "2급",
+      "meaning": "끊을, 결단할",
+      "example": "決斷 (결단) — 확실히 결정함",
+      "exampleKo": "뜻을 굳게 정함",
+      "synonyms": [
+        "決"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-10",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "決",
+      "reading": "결",
+      "pos": "2급",
+      "meaning": "결단할",
+      "example": "決定 (결정) — 확실히 정함",
+      "exampleKo": "여러 의견 가운데 하나로 정함",
+      "synonyms": [
+        "定"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-11",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "定",
+      "reading": "정",
+      "pos": "2급",
+      "meaning": "정할",
+      "example": "約定 (약정) — 약속하여 정함",
+      "exampleKo": "서로 약속해 정함",
+      "synonyms": [
+        "決"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-12",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "約",
+      "reading": "약",
+      "pos": "2급",
+      "meaning": "맺을",
+      "example": "約束 (약속) — 지키기로 정함",
+      "exampleKo": "서로 지키기로 다짐",
+      "synonyms": [
+        "束"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-13",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "束",
+      "reading": "속",
+      "pos": "2급",
+      "meaning": "묶을",
+      "example": "結束 (결속) — 하나로 묶임",
+      "exampleKo": "마음을 모아 하나가 됨",
+      "synonyms": [
+        "約"
+      ],
+      "antonyms": [
+        "散"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-14",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "變",
+      "reading": "변",
+      "pos": "2급",
+      "meaning": "변할",
+      "example": "變化 (변화) — 달라짐",
+      "exampleKo": "모습이나 상태가 달라짐",
+      "synonyms": [],
+      "antonyms": [
+        "不變"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-15",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "化",
+      "reading": "화",
+      "pos": "2급",
+      "meaning": "될",
+      "example": "文化 (문화) — 사람들이 이룬 생활 양식",
+      "exampleKo": "한 사회가 이룬 생활과 예술",
+      "synonyms": [
+        "變"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-16",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "經",
+      "reading": "경",
+      "pos": "2급",
+      "meaning": "지날, 다스릴",
+      "example": "經濟 (경제) — 물자를 생산하고 쓰는 활동",
+      "exampleKo": "재화를 만들고 나누는 활동",
+      "synonyms": [
+        "濟"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-17",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "濟",
+      "reading": "제",
+      "pos": "2급",
+      "meaning": "건널, 구제할",
+      "example": "救濟 (구제) — 어려운 사람을 도움",
+      "exampleKo": "힘든 사람을 도와 구함",
+      "synonyms": [
+        "經"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-18",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "政",
+      "reading": "정",
+      "pos": "2급",
+      "meaning": "정사",
+      "example": "政治 (정치) — 나라를 다스리는 일",
+      "exampleKo": "나라 살림을 다스리는 일",
+      "synonyms": [
+        "治"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-19",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "治",
+      "reading": "치",
+      "pos": "2급",
+      "meaning": "다스릴",
+      "example": "治療 (치료) — 병을 낫게 함",
+      "exampleKo": "병을 고쳐 낫게 함",
+      "synonyms": [
+        "政"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-20",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "社",
+      "reading": "사",
+      "pos": "2급",
+      "meaning": "모일",
+      "example": "社會 (사회) — 사람들이 모여 사는 조직",
+      "exampleKo": "사람들이 모여 이루는 생활 조직",
+      "synonyms": [
+        "會"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-21",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "會",
+      "reading": "회",
+      "pos": "2급",
+      "meaning": "모일",
+      "example": "會議 (회의) — 여럿이 모여 의논함",
+      "exampleKo": "여러 사람이 모여 의논함",
+      "synonyms": [
+        "社"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-22",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "敎",
+      "reading": "교",
+      "pos": "2급",
+      "meaning": "가르칠",
+      "example": "敎育 (교육) — 지식과 품성을 길러 줌",
+      "exampleKo": "지식과 인격을 길러 줌",
+      "synonyms": [
+        "育"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-23",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "育",
+      "reading": "육",
+      "pos": "2급",
+      "meaning": "기를",
+      "example": "體育 (체육) — 몸을 튼튼하게 기름",
+      "exampleKo": "몸과 마음을 건강하게 기름",
+      "synonyms": [
+        "敎"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-24",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "文",
+      "reading": "문",
+      "pos": "2급",
+      "meaning": "글월",
+      "example": "文字 (문자) — 말을 적는 부호",
+      "exampleKo": "말을 눈으로 볼 수 있게 적은 부호",
+      "synonyms": [
+        "字"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-25",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "學",
+      "reading": "학",
+      "pos": "2급",
+      "meaning": "배울",
+      "example": "學校 (학교) — 배우고 가르치는 곳",
+      "exampleKo": "학생을 가르치고 배우는 곳",
+      "synonyms": [
+        "校"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-26",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "校",
+      "reading": "교",
+      "pos": "2급",
+      "meaning": "학교",
+      "example": "校長 (교장) — 학교를 대표하는 사람",
+      "exampleKo": "학교를 이끌어 가는 책임자",
+      "synonyms": [
+        "學"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-27",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "自",
+      "reading": "자",
+      "pos": "2급",
+      "meaning": "스스로",
+      "example": "自身 (자신) — 자기 몸",
+      "exampleKo": "자기 몸이나 마음",
+      "synonyms": [
+        "己"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-28",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "由",
+      "reading": "유",
+      "pos": "2급",
+      "meaning": "말미암을",
+      "example": "自由 (자유) — 스스로 뜻대로 함",
+      "exampleKo": "남에게 매이지 않고 뜻대로 함",
+      "synonyms": [],
+      "antonyms": [
+        "束縛"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-29",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "平",
+      "reading": "평",
+      "pos": "2급",
+      "meaning": "평평할",
+      "example": "平和 (평화) — 다툼이 없이 고요함",
+      "exampleKo": "싸움 없이 조용하고 편안함",
+      "synonyms": [
+        "和"
+      ],
+      "antonyms": [
+        "戰爭"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-30",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "和",
+      "reading": "화",
+      "pos": "2급",
+      "meaning": "화할",
+      "example": "和合 (화합) — 어울려 하나 됨",
+      "exampleKo": "서로 어울려 사이좋게 됨",
+      "synonyms": [
+        "平"
+      ],
+      "antonyms": [
+        "鬪爭"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "h-31",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "期",
+      "reading": "기",
+      "pos": "2급",
+      "meaning": "기약할",
+      "example": "期待 (기대) — 바라며 기다림",
+      "exampleKo": "좋은 일이 있기를 바라며 기다림",
+      "synonyms": [
+        "待"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-32",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "待",
+      "reading": "대",
+      "pos": "2급",
+      "meaning": "기다릴",
+      "example": "待遇 (대우) — 사람을 대하는 방식",
+      "exampleKo": "사람을 맞아 대하는 태도와 형편",
+      "synonyms": [
+        "期"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-33",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "環",
+      "reading": "환",
+      "pos": "2급",
+      "meaning": "고리",
+      "example": "環境 (환경) — 둘러싼 조건",
+      "exampleKo": "사람을 둘러싼 자연과 사회의 조건",
+      "synonyms": [
+        "境"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-34",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "境",
+      "reading": "경",
+      "pos": "2급",
+      "meaning": "지경",
+      "example": "境界 (경계) — 나뉘는 한계",
+      "exampleKo": "서로 다른 곳을 가르는 한계",
+      "synonyms": [
+        "環"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-35",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "條",
+      "reading": "조",
+      "pos": "3급",
+      "meaning": "가지",
+      "example": "條件 (조건) — 갖추어야 할 요소",
+      "exampleKo": "일이 이루어지기 위해 갖추어야 할 것",
+      "synonyms": [
+        "件"
+      ],
+      "antonyms": [],
+      "enabled": true
+    },
+    {
+      "id": "h-36",
+      "kind": "HANJA",
+      "course": "hanja23",
+      "term": "件",
+      "reading": "건",
+      "pos": "3급",
+      "meaning": "사건, 물건",
+      "example": "事件 (사건) — 일어난 일",
+      "exampleKo": "세상에서 일어난 크고 작은 일",
+      "synonyms": [
+        "條"
+      ],
+      "antonyms": [],
+      "enabled": true
+    }
+  ]
+}
