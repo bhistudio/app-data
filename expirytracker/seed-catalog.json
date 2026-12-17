@@ -1,0 +1,1835 @@
+{
+  "schema": 1,
+  "schemaId": "bhistudio.expirytracker.catalog.v1",
+  "dataVersion": 2,
+  "catalogVersion": 2,
+  "publishedAt": "2026-12-17T13:30:00+09:00",
+  "minAppVersionCode": 1,
+  "notes": "v1.4.9: 영수증 제외어 120개(결제·합계·할인 보강) + 제외 접미어·합계 교차검증·이름 40자 규칙, 화장품·생활용품 키워드 43개, 마트 채소·육류·편의점 간식·생활용품 품목 52개 추가 (품목 147종 · 키워드 328개).",
+  "categories": [
+    {
+      "role": "FOOD",
+      "defaultName": "식재료"
+    },
+    {
+      "role": "HOUSEHOLD",
+      "defaultName": "생활소모품"
+    },
+    {
+      "role": "VEHICLE",
+      "defaultName": "차량·기타"
+    },
+    {
+      "role": "OTHER",
+      "defaultName": "기타"
+    }
+  ],
+  "keywords": [
+    {
+      "role": "FOOD",
+      "words": [
+        "우유",
+        "저지방우유",
+        "초코우유",
+        "두유",
+        "요거트",
+        "요구르트",
+        "요플레",
+        "그릭요거트",
+        "치즈",
+        "버터",
+        "마가린",
+        "생크림",
+        "휘핑크림",
+        "크림치즈",
+        "달걀",
+        "계란",
+        "메추리알",
+        "두부",
+        "순두부",
+        "부침개두부",
+        "콩나물",
+        "숙주",
+        "라면",
+        "라멘",
+        "우동",
+        "국수",
+        "소면",
+        "파스타면",
+        "스파게티면",
+        "당면",
+        "쫄면",
+        "냉면",
+        "떡",
+        "떡볶이",
+        "만두",
+        "물만두",
+        "김치",
+        "깍두기",
+        "총각김치",
+        "단무지",
+        "장아찌",
+        "젓갈",
+        "어묵",
+        "맛살",
+        "햄",
+        "소시지",
+        "베이컨",
+        "참치캔",
+        "스팸",
+        "즉석밥",
+        "컵밥",
+        "김",
+        "미역",
+        "다시마",
+        "멸치",
+        "고기",
+        "소고기",
+        "돼지고기",
+        "닭고기",
+        "삼겹살",
+        "목살",
+        "안심",
+        "갈비",
+        "닭가슴살",
+        "생선",
+        "고등어",
+        "연어",
+        "새우",
+        "오징어",
+        "조개",
+        "갈치",
+        "명태",
+        "참치",
+        "과일",
+        "사과",
+        "바나나",
+        "귤",
+        "오렌지",
+        "딸기",
+        "포도",
+        "수박",
+        "참외",
+        "복숭아",
+        "배추",
+        "양파",
+        "감자",
+        "고구마",
+        "당근",
+        "오이",
+        "호박",
+        "토마토",
+        "방울토마토",
+        "상추",
+        "깻잎",
+        "시금치",
+        "버섯",
+        "피망",
+        "파프리카",
+        "마늘",
+        "생강",
+        "대파",
+        "소스",
+        "간장",
+        "된장",
+        "고추장",
+        "쌈장",
+        "참기름",
+        "들기름",
+        "식용유",
+        "올리브유",
+        "식초",
+        "맛술",
+        "설탕",
+        "소금",
+        "후추",
+        "마요네즈",
+        "케첩",
+        "머스터드",
+        "드레싱",
+        "카레",
+        "육수",
+        "굴소스",
+        "액젓",
+        "빵",
+        "식빵",
+        "베이글",
+        "크루아상",
+        "케이크",
+        "쿠키",
+        "과자",
+        "초콜릿",
+        "젤리",
+        "커피",
+        "원두",
+        "생수",
+        "물",
+        "음료",
+        "주스",
+        "탄산수",
+        "콜라",
+        "사이다",
+        "에너지드링크",
+        "맥주",
+        "와인",
+        "소주",
+        "양배추",
+        "브로콜리",
+        "청양고추",
+        "풋고추",
+        "쪽파",
+        "실파",
+        "키위",
+        "파인애플",
+        "망고",
+        "블루베리",
+        "아보카도",
+        "삼각김밥",
+        "김밥",
+        "도시락",
+        "샌드위치",
+        "핫도그",
+        "이온음료",
+        "오리"
+      ]
+    },
+    {
+      "role": "HOUSEHOLD",
+      "words": [
+        "칫솔",
+        "전동칫솔",
+        "치약",
+        "가글",
+        "치실",
+        "칫솔모",
+        "샴푸",
+        "린스",
+        "컨디셔너",
+        "바디워시",
+        "비누",
+        "클렌저",
+        "폼클렌징",
+        "로션",
+        "크림",
+        "에센스",
+        "토너",
+        "세럼",
+        "선크림",
+        "선스프레이",
+        "핸드크림",
+        "립밤",
+        "쉐이빙폼",
+        "면도기",
+        "면도날",
+        "면도크림",
+        "수건",
+        "타월",
+        "세제",
+        "세탁세제",
+        "주방세제",
+        "섬유유연제",
+        "표백제",
+        "얼룩제거",
+        "수세미",
+        "행주",
+        "걸레",
+        "청소포",
+        "물티슈",
+        "티슈",
+        "휴지",
+        "화장지",
+        "키친타월",
+        "종이컵",
+        "쓰레기봉투",
+        "탈취제",
+        "방향제",
+        "제습제",
+        "벌레약",
+        "모기향",
+        "필터",
+        "정수기 필터",
+        "공기청정기 필터",
+        "헤파필터",
+        "필터교체",
+        "렌즈",
+        "콘택트렌즈",
+        "소프트렌즈",
+        "렌즈세정액",
+        "인공눈물",
+        "안대",
+        "마스크",
+        "손소독제",
+        "소독티슈",
+        "반창고",
+        "붕대",
+        "생리대",
+        "기저귀",
+        "면봉",
+        "영양제",
+        "비타민",
+        "비타민C",
+        "비타민D",
+        "오메가3",
+        "유산균",
+        "프로바이오틱스",
+        "홍삼",
+        "콜라겐",
+        "루테인",
+        "마그네슘",
+        "칼슘",
+        "철분",
+        "아연",
+        "멀티비타민",
+        "소화제",
+        "감기약",
+        "두통약",
+        "진통제",
+        "연고",
+        "파스",
+        "밴드",
+        "알약",
+        "약",
+        "건전지",
+        "배터리",
+        "전구",
+        "형광등",
+        "면도",
+        "칼날",
+        "문구",
+        "볼펜",
+        "사료",
+        "간식",
+        "모래",
+        "배변패드",
+        "클렌징",
+        "클렌징오일",
+        "클렌징폼",
+        "앰플",
+        "미스트",
+        "아이크림",
+        "수분크림",
+        "마스크팩",
+        "각질",
+        "필링",
+        "쿠션",
+        "파운데이션",
+        "립스틱",
+        "아이섀도",
+        "매니큐어",
+        "네일",
+        "향수",
+        "디퓨저",
+        "화장솜",
+        "락스",
+        "곰팡이제거제",
+        "배수구클리너",
+        "고무장갑",
+        "구강청결제",
+        "립케어"
+      ]
+    },
+    {
+      "role": "VEHICLE",
+      "words": [
+        "엔진오일",
+        "오일",
+        "미션오일",
+        "브레이크오일",
+        "부동액",
+        "냉각수",
+        "워셔액",
+        "와이퍼",
+        "와이퍼블레이드",
+        "타이어",
+        "스노우타이어",
+        "에어컨필터",
+        "에어필터",
+        "캐빈필터",
+        "오일필터",
+        "연료필터",
+        "배터리",
+        "자동차배터리",
+        "브레이크패드",
+        "타이어압",
+        "차량",
+        "자동차",
+        "세차",
+        "광택제",
+        "실내세정제",
+        "핸들커버",
+        "부동액교체",
+        "엔진",
+        "타이밍벨트",
+        "점화플러그",
+        "등록",
+        "보험",
+        "자동차세",
+        "정기점검",
+        "소모품교체"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "name": "우유",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": [
+        "서울우유",
+        "매일우유",
+        "저지방우유",
+        "초코우유",
+        "우유1L"
+      ]
+    },
+    {
+      "name": "두유",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "ROOM",
+      "aliases": [
+        "매일두유",
+        "검은콩두유"
+      ]
+    },
+    {
+      "name": "요거트",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": [
+        "요구르트",
+        "요플레",
+        "그릭요거트"
+      ]
+    },
+    {
+      "name": "치즈",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "FRIDGE",
+      "aliases": [
+        "슬라이스치즈",
+        "모차렐라"
+      ]
+    },
+    {
+      "name": "버터",
+      "role": "FOOD",
+      "cycleDays": 60,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "달걀",
+      "role": "FOOD",
+      "cycleDays": 21,
+      "location": "FRIDGE",
+      "aliases": [
+        "계란",
+        "달걀30구",
+        "계란한판",
+        "특란"
+      ]
+    },
+    {
+      "name": "두부",
+      "role": "FOOD",
+      "cycleDays": 5,
+      "location": "FRIDGE",
+      "aliases": [
+        "순두부",
+        "부침두부",
+        "찌개두부"
+      ]
+    },
+    {
+      "name": "김치",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "FRIDGE",
+      "aliases": [
+        "배추김치",
+        "포기김치",
+        "깍두기"
+      ]
+    },
+    {
+      "name": "라면",
+      "role": "FOOD",
+      "cycleDays": 90,
+      "location": "ROOM",
+      "aliases": [
+        "봉지라면",
+        "컵라면"
+      ]
+    },
+    {
+      "name": "우동",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "만두",
+      "role": "FOOD",
+      "cycleDays": 60,
+      "location": "FREEZER",
+      "aliases": [
+        "물만두",
+        "군만두"
+      ]
+    },
+    {
+      "name": "떡",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": [
+        "떡볶이떡",
+        "가래떡"
+      ]
+    },
+    {
+      "name": "햄",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": [
+        "슬라이스햄",
+        "통햄"
+      ]
+    },
+    {
+      "name": "소시지",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": [
+        "비엔나",
+        "프랑크"
+      ]
+    },
+    {
+      "name": "베이컨",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "참치캔",
+      "role": "FOOD",
+      "cycleDays": 365,
+      "location": "ROOM",
+      "aliases": [
+        "동원참치",
+        "참치"
+      ]
+    },
+    {
+      "name": "즉석밥",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": [
+        "햇반"
+      ]
+    },
+    {
+      "name": "김",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": [
+        "조미김",
+        "김밥김"
+      ]
+    },
+    {
+      "name": "미역",
+      "role": "FOOD",
+      "cycleDays": 365,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "소고기",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "location": "FRIDGE",
+      "aliases": [
+        "한우",
+        "등심",
+        "불고기용"
+      ]
+    },
+    {
+      "name": "돼지고기",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "location": "FRIDGE",
+      "aliases": [
+        "삼겹살",
+        "목살",
+        "앞다리"
+      ]
+    },
+    {
+      "name": "닭고기",
+      "role": "FOOD",
+      "cycleDays": 2,
+      "location": "FRIDGE",
+      "aliases": [
+        "닭가슴살",
+        "닭다리"
+      ]
+    },
+    {
+      "name": "생선",
+      "role": "FOOD",
+      "cycleDays": 2,
+      "location": "FRIDGE",
+      "aliases": [
+        "고등어",
+        "갈치"
+      ]
+    },
+    {
+      "name": "새우",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "FREEZER",
+      "aliases": [
+        "흰다리새우"
+      ]
+    },
+    {
+      "name": "오징어",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "FREEZER",
+      "aliases": []
+    },
+    {
+      "name": "사과",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "바나나",
+      "role": "FOOD",
+      "cycleDays": 5,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "귤",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "ROOM",
+      "aliases": [
+        "감귤",
+        "한라봉"
+      ]
+    },
+    {
+      "name": "딸기",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "포도",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": [
+        "샤인머스캣"
+      ]
+    },
+    {
+      "name": "양파",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "감자",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "고구마",
+      "role": "FOOD",
+      "cycleDays": 21,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "당근",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "오이",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "대파",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "상추",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "시금치",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "버섯",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": [
+        "느타리",
+        "새송이"
+      ]
+    },
+    {
+      "name": "토마토",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": [
+        "방울토마토"
+      ]
+    },
+    {
+      "name": "간장",
+      "role": "FOOD",
+      "cycleDays": 365,
+      "location": "ROOM",
+      "aliases": [
+        "양조간장",
+        "국간장"
+      ]
+    },
+    {
+      "name": "된장",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "FRIDGE",
+      "aliases": [
+        "된장찌개"
+      ]
+    },
+    {
+      "name": "고추장",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "참기름",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "식용유",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": [
+        "카놀라유",
+        "올리브유"
+      ]
+    },
+    {
+      "name": "설탕",
+      "role": "FOOD",
+      "cycleDays": 365,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "소금",
+      "role": "FOOD",
+      "cycleDays": 730,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "마요네즈",
+      "role": "FOOD",
+      "cycleDays": 60,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "케첩",
+      "role": "FOOD",
+      "cycleDays": 90,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "빵",
+      "role": "FOOD",
+      "cycleDays": 4,
+      "location": "ROOM",
+      "aliases": [
+        "식빵",
+        "베이글"
+      ]
+    },
+    {
+      "name": "과자",
+      "role": "FOOD",
+      "cycleDays": 90,
+      "location": "ROOM",
+      "aliases": [
+        "쿠키",
+        "크래커"
+      ]
+    },
+    {
+      "name": "초콜릿",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "커피",
+      "role": "FOOD",
+      "cycleDays": 90,
+      "location": "ROOM",
+      "aliases": [
+        "원두",
+        "캡슐커피"
+      ]
+    },
+    {
+      "name": "생수",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": [
+        "물",
+        "미네랄워터"
+      ]
+    },
+    {
+      "name": "주스",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": [
+        "오렌지주스"
+      ]
+    },
+    {
+      "name": "맥주",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "location": "ROOM",
+      "aliases": []
+    },
+    {
+      "name": "칫솔",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": null,
+      "aliases": [
+        "칫솔모"
+      ]
+    },
+    {
+      "name": "치약",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "샴푸",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "린스",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "바디워시",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "비누",
+      "role": "HOUSEHOLD",
+      "cycleDays": 120,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "세탁세제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": [
+        "액체세제"
+      ]
+    },
+    {
+      "name": "섬유유연제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "주방세제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "수세미",
+      "role": "HOUSEHOLD",
+      "cycleDays": 30,
+      "location": null,
+      "aliases": [
+        "수세미스펀지"
+      ]
+    },
+    {
+      "name": "물티슈",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "휴지",
+      "role": "HOUSEHOLD",
+      "cycleDays": 30,
+      "location": null,
+      "aliases": [
+        "화장지",
+        "두루마리"
+      ]
+    },
+    {
+      "name": "키친타월",
+      "role": "HOUSEHOLD",
+      "cycleDays": 45,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "쓰레기봉투",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": [
+        "종량제봉투"
+      ]
+    },
+    {
+      "name": "정수기 필터",
+      "role": "HOUSEHOLD",
+      "cycleDays": 120,
+      "location": null,
+      "aliases": [
+        "필터",
+        "정수필터"
+      ]
+    },
+    {
+      "name": "공기청정기 필터",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "location": null,
+      "aliases": [
+        "헤파필터"
+      ]
+    },
+    {
+      "name": "렌즈",
+      "role": "HOUSEHOLD",
+      "cycleDays": 30,
+      "location": null,
+      "aliases": [
+        "소프트렌즈",
+        "콘택트렌즈"
+      ]
+    },
+    {
+      "name": "렌즈세정액",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "마스크",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "location": null,
+      "aliases": [
+        "KF94"
+      ]
+    },
+    {
+      "name": "손소독제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "반창고",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "location": null,
+      "aliases": [
+        "밴드"
+      ]
+    },
+    {
+      "name": "생리대",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "기저귀",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "영양제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": [
+        "비타민",
+        "유산균",
+        "오메가3"
+      ]
+    },
+    {
+      "name": "비타민",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "유산균",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": "FRIDGE",
+      "aliases": []
+    },
+    {
+      "name": "소화제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "감기약",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "건전지",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "location": null,
+      "aliases": [
+        "배터리"
+      ]
+    },
+    {
+      "name": "전구",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "location": null,
+      "aliases": [
+        "LED"
+      ]
+    },
+    {
+      "name": "사료",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": null,
+      "aliases": [
+        "강아지사료",
+        "고양이사료"
+      ]
+    },
+    {
+      "name": "배변패드",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "엔진오일",
+      "role": "VEHICLE",
+      "cycleDays": 180,
+      "location": null,
+      "aliases": [
+        "오일교환"
+      ]
+    },
+    {
+      "name": "와이퍼",
+      "role": "VEHICLE",
+      "cycleDays": 180,
+      "location": null,
+      "aliases": [
+        "와이퍼블레이드"
+      ]
+    },
+    {
+      "name": "타이어",
+      "role": "VEHICLE",
+      "cycleDays": 1095,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "부동액",
+      "role": "VEHICLE",
+      "cycleDays": 730,
+      "location": null,
+      "aliases": [
+        "냉각수"
+      ]
+    },
+    {
+      "name": "에어컨필터",
+      "role": "VEHICLE",
+      "cycleDays": 180,
+      "location": null,
+      "aliases": [
+        "캐빈필터"
+      ]
+    },
+    {
+      "name": "브레이크패드",
+      "role": "VEHICLE",
+      "cycleDays": 730,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "자동차배터리",
+      "role": "VEHICLE",
+      "cycleDays": 1460,
+      "location": null,
+      "aliases": []
+    },
+    {
+      "name": "양배추",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "aliases": [
+        "양배추쌈",
+        "알배기"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "브로콜리",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "콩나물",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "청양고추",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "aliases": [
+        "풋고추"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "깐마늘",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "aliases": [
+        "마늘",
+        "통마늘"
+      ],
+      "location": "ROOM"
+    },
+    {
+      "name": "쪽파",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "aliases": [
+        "실파"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "방울토마토",
+      "role": "FOOD",
+      "cycleDays": 7,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "키위",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "aliases": [
+        "골드키위"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "파인애플",
+      "role": "FOOD",
+      "cycleDays": 5,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "망고",
+      "role": "FOOD",
+      "cycleDays": 5,
+      "aliases": [
+        "애플망고"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "블루베리",
+      "role": "FOOD",
+      "cycleDays": 5,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "아보카도",
+      "role": "FOOD",
+      "cycleDays": 5,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "오리고기",
+      "role": "FOOD",
+      "cycleDays": 3,
+      "aliases": [
+        "오리",
+        "훈제오리"
+      ],
+      "location": "FREEZER"
+    },
+    {
+      "name": "조개",
+      "role": "FOOD",
+      "cycleDays": 2,
+      "aliases": [
+        "바지락",
+        "모시조개"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "멸치",
+      "role": "FOOD",
+      "cycleDays": 365,
+      "aliases": [
+        "잔멸치",
+        "국멸치"
+      ],
+      "location": "ROOM"
+    },
+    {
+      "name": "어묵",
+      "role": "FOOD",
+      "cycleDays": 14,
+      "aliases": [
+        "맛살",
+        "사각어묵"
+      ],
+      "location": "FREEZER"
+    },
+    {
+      "name": "삼각김밥",
+      "role": "FOOD",
+      "cycleDays": 1,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "김밥",
+      "role": "FOOD",
+      "cycleDays": 1,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "도시락",
+      "role": "FOOD",
+      "cycleDays": 1,
+      "aliases": [
+        "편의점도시락"
+      ],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "샌드위치",
+      "role": "FOOD",
+      "cycleDays": 2,
+      "aliases": [],
+      "location": "FRIDGE"
+    },
+    {
+      "name": "핫도그",
+      "role": "FOOD",
+      "cycleDays": 30,
+      "aliases": [],
+      "location": "FREEZER"
+    },
+    {
+      "name": "아이스크림",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "aliases": [
+        "빙과"
+      ],
+      "location": "FREEZER"
+    },
+    {
+      "name": "젤리",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "aliases": [
+        "젤리류"
+      ],
+      "location": "ROOM"
+    },
+    {
+      "name": "이온음료",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "aliases": [
+        "게토레이",
+        "포카리스웨트"
+      ],
+      "location": "ROOM"
+    },
+    {
+      "name": "콜라",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "aliases": [
+        "코카콜라",
+        "펩시",
+        "제로콜라"
+      ],
+      "location": "ROOM"
+    },
+    {
+      "name": "사이다",
+      "role": "FOOD",
+      "cycleDays": 180,
+      "aliases": [
+        "칠성사이다",
+        "스프라이트"
+      ],
+      "location": "ROOM"
+    },
+    {
+      "name": "클렌징오일",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "클렌징",
+        "클렌징폼"
+      ]
+    },
+    {
+      "name": "토너",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "스킨",
+        "토너패드"
+      ]
+    },
+    {
+      "name": "로션",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "바디로션"
+      ]
+    },
+    {
+      "name": "에센스",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": []
+    },
+    {
+      "name": "세럼",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "앰플"
+      ]
+    },
+    {
+      "name": "아이크림",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": []
+    },
+    {
+      "name": "수분크림",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "보습크림"
+      ]
+    },
+    {
+      "name": "마스크팩",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "aliases": [
+        "시트마스크"
+      ]
+    },
+    {
+      "name": "선크림",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "aliases": [
+        "선스프레이",
+        "선블록"
+      ]
+    },
+    {
+      "name": "핸드크림",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": []
+    },
+    {
+      "name": "립밤",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "aliases": [
+        "립케어"
+      ]
+    },
+    {
+      "name": "치실",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "aliases": []
+    },
+    {
+      "name": "가글",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "구강청결제"
+      ]
+    },
+    {
+      "name": "화장솜",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "aliases": [
+        "코튼"
+      ]
+    },
+    {
+      "name": "면봉",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "aliases": []
+    },
+    {
+      "name": "수건",
+      "role": "HOUSEHOLD",
+      "cycleDays": 365,
+      "aliases": [
+        "타월"
+      ]
+    },
+    {
+      "name": "행주",
+      "role": "HOUSEHOLD",
+      "cycleDays": 30,
+      "aliases": []
+    },
+    {
+      "name": "탈취제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "aliases": [
+        "패브릭탈취제"
+      ]
+    },
+    {
+      "name": "방향제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "aliases": [
+        "디퓨저"
+      ]
+    },
+    {
+      "name": "제습제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 60,
+      "aliases": []
+    },
+    {
+      "name": "모기향",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "aliases": [
+        "모기퇴치제"
+      ]
+    },
+    {
+      "name": "벌레약",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "살충제"
+      ]
+    },
+    {
+      "name": "락스",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": [
+        "유한락스"
+      ]
+    },
+    {
+      "name": "곰팡이제거제",
+      "role": "HOUSEHOLD",
+      "cycleDays": 180,
+      "aliases": []
+    },
+    {
+      "name": "배수구클리너",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "aliases": []
+    },
+    {
+      "name": "고무장갑",
+      "role": "HOUSEHOLD",
+      "cycleDays": 90,
+      "aliases": []
+    }
+  ],
+  "frequentSeeds": [
+    "우유",
+    "달걀",
+    "칫솔",
+    "정수기 필터",
+    "엔진오일",
+    "렌즈"
+  ],
+  "samples": [
+    {
+      "name": "우유",
+      "role": "FOOD",
+      "dueInDays": 2,
+      "cycleDays": 7,
+      "qty": 1
+    },
+    {
+      "name": "두부",
+      "role": "FOOD",
+      "dueInDays": 5,
+      "cycleDays": 5,
+      "qty": 1
+    },
+    {
+      "name": "달걀",
+      "role": "FOOD",
+      "dueInDays": 15,
+      "cycleDays": 21,
+      "qty": 10
+    },
+    {
+      "name": "요거트",
+      "role": "FOOD",
+      "dueInDays": -1,
+      "cycleDays": 14,
+      "qty": 3
+    },
+    {
+      "name": "칫솔",
+      "role": "HOUSEHOLD",
+      "dueInDays": 38,
+      "cycleDays": 60,
+      "qty": 2
+    },
+    {
+      "name": "정수기 필터",
+      "role": "HOUSEHOLD",
+      "dueInDays": 74,
+      "cycleDays": 120,
+      "qty": 1
+    },
+    {
+      "name": "엔진오일",
+      "role": "VEHICLE",
+      "dueInDays": 168,
+      "cycleDays": 180,
+      "qty": 1
+    }
+  ],
+  "barcodes": [],
+  "receipt": {
+    "excludeWords": [
+      "합계",
+      "총계",
+      "소계",
+      "중간",
+      "총액",
+      "합계금액",
+      "부가세",
+      "과세",
+      "면세",
+      "세액",
+      "공급",
+      "봉사료",
+      "절사",
+      "반올림",
+      "상품금액",
+      "구매액",
+      "판매",
+      "매출",
+      "정산",
+      "청구",
+      "차감",
+      "카드",
+      "신용카드",
+      "체크카드",
+      "현금",
+      "현금영수증",
+      "상품권",
+      "승인",
+      "승인번호",
+      "거래",
+      "거래번호",
+      "일련번호",
+      "가맹",
+      "상호",
+      "업태",
+      "종목",
+      "주소",
+      "계산원",
+      "카운터",
+      "POS",
+      "할부",
+      "일시불",
+      "결제",
+      "포인트",
+      "적립",
+      "사용",
+      "잔액",
+      "잔돈",
+      "누적",
+      "누계",
+      "할인",
+      "즉시할인",
+      "행사",
+      "쿠폰",
+      "마일리지",
+      "캐쉬백",
+      "멤버십",
+      "받은",
+      "거스름",
+      "무료",
+      "서비스",
+      "사은품",
+      "증정",
+      "덤",
+      "봉투",
+      "봉지",
+      "비닐",
+      "포장",
+      "배송",
+      "배달",
+      "주문",
+      "주문번호",
+      "택배",
+      "매장",
+      "지점",
+      "대표",
+      "사업자",
+      "사업자번호",
+      "전화",
+      "TEL",
+      "FAX",
+      "홈페이지",
+      "영수증",
+      "매출전표",
+      "간이영수증",
+      "세금계산서",
+      "계산서",
+      "품명",
+      "단가",
+      "수량",
+      "금액",
+      "바코드",
+      "No",
+      "번호",
+      "일시",
+      "회원",
+      "고객",
+      "교환",
+      "환불",
+      "반품",
+      "환경부담금",
+      "공병",
+      "예치금",
+      "주차",
+      "VAT",
+      "TAX",
+      "TOTAL",
+      "SUBTOTAL",
+      "CASH",
+      "CARD",
+      "CHANGE",
+      "DISCOUNT",
+      "POINT",
+      "SALE",
+      "PRICE",
+      "QTY",
+      "AMOUNT",
+      "ITEM",
+      "COUNT",
+      "BALANCE"
+    ],
+    "headerWords": [
+      "영수증",
+      "매출전표",
+      "간이영수증",
+      "세금계산서"
+    ],
+    "quantitySuffix": [
+      "개",
+      "입",
+      "구",
+      "매",
+      "병",
+      "봉",
+      "팩",
+      "박스",
+      "포",
+      "장"
+    ],
+    "maxItems": 50,
+    "excludeSuffixWords": [
+      "카드",
+      "포인트",
+      "금액",
+      "합계",
+      "총액",
+      "할인",
+      "쿠폰"
+    ],
+    "totalWords": [
+      "합계",
+      "총액",
+      "총구매",
+      "결제금액",
+      "판매액",
+      "매출액",
+      "청구금액"
+    ],
+    "maxNameLength": 40
+  },
+  "defaults": {
+    "cycleChips": [
+      7,
+      14,
+      30,
+      60,
+      90,
+      180
+    ],
+    "dueChips": [
+      1,
+      3,
+      7,
+      14,
+      30
+    ]
+  }
+}
