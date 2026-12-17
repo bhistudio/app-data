@@ -25,7 +25,7 @@ app-data/
 | 폴더 | 앱 패키지 | 주요 파일 | 쓰는 앱 버전 |
 |---|---|---|---|
 | `shared/` | (공통) | 개인정보처리방침 등 | 전 앱 |
-| `expirytracker/` | `com.bhistudio.expirytracker` | `seed-catalog.json` — 자동 분류 키워드, 품목 카탈로그, 영수증 제외어 | v1.3.0(versionCode 7) 이상 |
+| `expirytracker/` | `com.bhistudio.expirytracker` | `seed-catalog.json` — 자동 분류 키워드, 품목 카탈로그, 영수증 제외어 | 카탈로그 동기화는 v1.3.0(versionCode 7)부터, 파일의 `minAppVersionCode`는 1 |
 | `sudoku/` | `com.bhistudio.sudoku` | (추가 예정) | — |
 | `dailyword/` | `com.bhistudio.dailyword` | (추가 예정) | — |
 
@@ -63,7 +63,7 @@ app-data/
 | 키 | 필수 | 뜻 |
 |---|---|---|
 | `schema` | ✔ | 데이터 구조 세대. **정수**로 두고, 구조가 바뀌어 앱이 모르는 값이 되면 앱은 파일 전체를 쓰지 않습니다. |
-| `schemaId` | 권장 | 이 파일의 정식 이름(문자열). 앱이 `schema` 숫자와 함께 확인용으로 읽습니다. |
+| `schemaId` | 권장 | 이 파일의 정식 이름(문자열). 지금은 사람과 도구가 읽는 식별자이고, 소비기한 앱처럼 `schema` 정수만 읽는 앱은 이 키를 무시합니다(파싱에는 영향 없음). |
 | `dataVersion` | ✔ | 내용 세대. **올리기만** 합니다(내리면 앱이 무시). 앱에 설치된 값보다 클 때만 적용됩니다. 카탈로그처럼 `catalogVersion`이라는 이름을 이미 쓰는 앱은 그 키를 그대로 씁니다. |
 | `minAppVersionCode` | ✔ | 이 파일을 쓸 수 있는 **최소 앱 versionCode**. 앱은 자기 versionCode가 이 값보다 작으면 받지 않습니다. |
 | `publishedAt` | 권장 | 배포 시각(ISO 8601, `+09:00`). |
