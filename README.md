@@ -27,7 +27,7 @@ app-data/
 | `shared/` | (공통) | 개인정보처리방침 등 | 전 앱 |
 | `expirytracker/` | `com.bhistudio.expirytracker` | `seed-catalog.json` — 자동 분류 키워드, 품목 카탈로그, 영수증 제외어 | 카탈로그 동기화는 v1.3.0(versionCode 7)부터, 파일의 `minAppVersionCode`는 1 |
 | `sudoku/` | `com.bhistudio.sudoku` | (추가 예정) | — |
-| `dailyword/` | `com.bhistudio.dailyword` | `daily-words.json` — 영단어 78 + 한자 36 (코스·뜻·예문·유의어), `README.md` — 수정 규칙·이력 | 데이터 동기화는 v1.0.0(versionCode 1)부터, 파일의 `minAppVersionCode`는 1 |
+| `dailyword/` | `com.bhistudio.dailyword` | `daily-words.json` — 6개 테마·16개 코스, 영단어 500 + 한자 388 = 888개 (뜻·예문·유의어, 한자 부수·획수), `README.md` — 수정 규칙·이력 | 데이터 동기화는 v1.0.0(versionCode 1)부터, 테마·부수/획수는 v1.2.0(versionCode 3)부터(구버전도 읽힘), 파일의 `minAppVersionCode`는 1 |
 
 - 앱 안에 넣는 **내장 사본**(`app/src/main/assets/…`)은 오프라인·폴백용으로 남겨 둡니다.
   이 저장소의 파일은 그 위에 덮어쓰는 **갱신본**이고, 앱은 받은 파일을 바로 쓰지 않고 다음 실행에 반영합니다.
@@ -102,3 +102,4 @@ app-data/
 - 2026-12-18: 저장소 개설. `expirytracker/seed-catalog.json`을 `expiry-tracker-android/catalog/seed-catalog.json`에서 이관.
   앱의 원격 카탈로그 주소를 `byun7448/expiry-tracker-android/main/catalog/…` → `bhistudio/app-data/main/expirytracker/…`로 변경(v1.4.13-test).
 - 2026-12-18: `dailyword/daily-words.json`(dataVersion 1) 첫 배포 — 오늘의 영단어·한자 앱 v1.0.0-test의 원격 갱신본.
+- 2026-12-19: `dailyword/daily-words.json`(dataVersion 2) 테마 확장 — 6개 테마·16개 코스, 영단어 500 + 한자 388 = 888개, `themes`·코스 `theme`·한자 `radical`/`strokes` 추가(`minAppVersionCode` 1 유지).
