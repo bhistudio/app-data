@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "schemaId": "bhistudio.expirytracker.catalog.v1",
-  "dataVersion": 3,
-  "catalogVersion": 3,
-  "publishedAt": "2026-12-25T12:45:00+09:00",
+  "dataVersion": 4,
+  "catalogVersion": 4,
+  "publishedAt": "2026-12-25T10:33:14Z",
   "minAppVersionCode": 16,
-  "notes": "v3: 1,575종 · 12분류(+기타) · 11위치 · items[*].mode 직접 명시 (시트 1:1) · 분류→품목명 가나다순",
+  "notes": "v3: 1,575종 · 12분류(+기타) · 11위치 · items[*].mode 직접 명시 (시트 1:1) · 분류→품목명 가나다순 · 2026-12-25 기한 기준 보정(비식품 180~365일·도구류 CYCLE) · 김장무·김장배추·절임배추 채소 이동 (v4)",
   "categories": [
     {
       "role": "FRUIT",
@@ -1421,7 +1421,7 @@
     {
       "name": "펫탈취제",
       "role": "PET",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1468,7 +1468,7 @@
     {
       "name": "가루세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1477,7 +1477,7 @@
     {
       "name": "가스레인지세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1486,7 +1486,7 @@
     {
       "name": "각티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1589,7 +1589,7 @@
     {
       "name": "곽티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1598,7 +1598,7 @@
     {
       "name": "구강티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1634,29 +1634,11 @@
     {
       "name": "기름때제거제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
       "mode": "EXPIRY"
-    },
-    {
-      "name": "김장무",
-      "role": "HOUSEHOLD",
-      "cycleDays": 30,
-      "location": "UTILITY",
-      "aliases": [],
-      "addedAt": "2026-12-25",
-      "mode": "CYCLE"
-    },
-    {
-      "name": "김장배추",
-      "role": "HOUSEHOLD",
-      "cycleDays": 30,
-      "location": "UTILITY",
-      "aliases": [],
-      "addedAt": "2026-12-25",
-      "mode": "CYCLE"
     },
     {
       "name": "깔창",
@@ -1688,7 +1670,7 @@
     {
       "name": "냉장고탈취제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1724,7 +1706,7 @@
     {
       "name": "다목적세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1751,7 +1733,7 @@
     {
       "name": "드럼세탁기세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1863,7 +1845,7 @@
     {
       "name": "모기향",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [
         "모기퇴치제"
@@ -1892,7 +1874,7 @@
     {
       "name": "물티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -1902,7 +1884,7 @@
     {
       "name": "물티슈리필",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1920,7 +1902,7 @@
     {
       "name": "민트치약",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1938,7 +1920,7 @@
     {
       "name": "바닥청소세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1947,7 +1929,7 @@
     {
       "name": "바디물티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -1965,7 +1947,7 @@
     {
       "name": "바퀴벌레약",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2001,7 +1983,7 @@
     {
       "name": "방향제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [
         "디퓨저"
@@ -2021,7 +2003,7 @@
     {
       "name": "배수관뚫음제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2043,7 +2025,7 @@
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "배수구스트레이너",
@@ -2052,12 +2034,12 @@
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "배수구클리너",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -2077,7 +2059,7 @@
     {
       "name": "벌레퇴치제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2086,7 +2068,7 @@
     {
       "name": "변기세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2113,7 +2095,7 @@
     {
       "name": "불소치약",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2167,7 +2149,7 @@
     {
       "name": "산소계표백제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2221,7 +2203,7 @@
     {
       "name": "섬유유연제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -2275,7 +2257,7 @@
     {
       "name": "세탁세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [
         "액체세제"
@@ -2296,7 +2278,7 @@
     {
       "name": "소독티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2305,7 +2287,7 @@
     {
       "name": "손물티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2314,7 +2296,7 @@
     {
       "name": "손세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2332,7 +2314,7 @@
     {
       "name": "손소독티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2422,7 +2404,7 @@
     {
       "name": "시트세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2431,7 +2413,7 @@
     {
       "name": "식기세척기세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 60,
+      "cycleDays": 365,
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2530,7 +2512,7 @@
     {
       "name": "싱크대탈취제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2595,7 +2577,7 @@
     {
       "name": "얼룩제거제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2604,7 +2586,7 @@
     {
       "name": "에어컨세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2631,7 +2613,7 @@
     {
       "name": "여행용휴지",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2649,7 +2631,7 @@
     {
       "name": "염소계표백제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2667,7 +2649,7 @@
     {
       "name": "오븐세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2694,7 +2676,7 @@
     {
       "name": "욕실세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2730,7 +2712,7 @@
     {
       "name": "유리세정제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2847,15 +2829,6 @@
       "mode": "CYCLE"
     },
     {
-      "name": "절임배추",
-      "role": "HOUSEHOLD",
-      "cycleDays": 30,
-      "location": "UTILITY",
-      "aliases": [],
-      "addedAt": "2026-12-25",
-      "mode": "CYCLE"
-    },
-    {
       "name": "점보롤",
       "role": "HOUSEHOLD",
       "cycleDays": 60,
@@ -2907,7 +2880,7 @@
     {
       "name": "제습제",
       "role": "HOUSEHOLD",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -2952,7 +2925,7 @@
     {
       "name": "주방클리너",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -2961,7 +2934,7 @@
     {
       "name": "중성세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3024,7 +2997,7 @@
     {
       "name": "청소물티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3078,7 +3051,7 @@
     {
       "name": "치약",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -3127,7 +3100,7 @@
     {
       "name": "캡슐세제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3154,7 +3127,7 @@
     {
       "name": "탈취제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [
         "패브릭탈취제"
@@ -3183,7 +3156,7 @@
     {
       "name": "패브릭탈취제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3237,7 +3210,7 @@
     {
       "name": "표백제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3255,7 +3228,7 @@
     {
       "name": "피톤치드탈취제",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "UTILITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3264,7 +3237,7 @@
     {
       "name": "항균물티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3291,11 +3264,11 @@
     {
       "name": "혀클리너",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "형광등",
@@ -3318,7 +3291,7 @@
     {
       "name": "화이트닝치약",
       "role": "HOUSEHOLD",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3345,7 +3318,7 @@
     {
       "name": "휴대용물티슈",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3363,7 +3336,7 @@
     {
       "name": "휴대용화장지",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -3372,7 +3345,7 @@
     {
       "name": "휴지",
       "role": "HOUSEHOLD",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [
         "화장지",
@@ -4384,7 +4357,7 @@
     {
       "name": "두유",
       "role": "FOOD",
-      "cycleDays": 14,
+      "cycleDays": 180,
       "location": "ROOM",
       "aliases": [
         "매일두유",
@@ -8505,7 +8478,7 @@
     {
       "name": "비타민",
       "role": "HEALTH",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "MEDICINE",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -8676,7 +8649,7 @@
     {
       "name": "영양제",
       "role": "HEALTH",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "MEDICINE",
       "aliases": [
         "비타민",
@@ -8707,7 +8680,7 @@
     {
       "name": "유산균",
       "role": "HEALTH",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "FRIDGE",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -9005,7 +8978,7 @@
     {
       "name": "기저귀",
       "role": "BABY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -9014,7 +8987,7 @@
     {
       "name": "기저귀크림",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9023,7 +8996,7 @@
     {
       "name": "발진크림",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9032,7 +9005,7 @@
     {
       "name": "밴드형기저귀",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9041,7 +9014,7 @@
     {
       "name": "베이비로션",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9050,7 +9023,7 @@
     {
       "name": "베이비바스",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9059,7 +9032,7 @@
     {
       "name": "베이비샴푸",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9068,7 +9041,7 @@
     {
       "name": "베이비오일",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9077,7 +9050,7 @@
     {
       "name": "베이비크림",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9113,7 +9086,7 @@
     {
       "name": "신생아기저귀",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9149,7 +9122,7 @@
     {
       "name": "아기로션",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9158,16 +9131,16 @@
     {
       "name": "아기면봉",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "아기물티슈",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9176,7 +9149,7 @@
     {
       "name": "아기바스",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9185,7 +9158,7 @@
     {
       "name": "아기샴푸",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9203,7 +9176,7 @@
     {
       "name": "아기세제",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9216,7 +9189,7 @@
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "아기쌀과자",
@@ -9230,7 +9203,7 @@
     {
       "name": "아기치약",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9248,7 +9221,7 @@
     {
       "name": "아기크림",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9275,16 +9248,16 @@
     {
       "name": "유아면봉",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "유아물티슈",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9302,7 +9275,7 @@
     {
       "name": "유아세제",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9315,21 +9288,21 @@
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "유아식기",
       "role": "BABY",
-      "cycleDays": 180,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "유아치약",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9356,11 +9329,11 @@
     {
       "name": "이유식그릇",
       "role": "BABY",
-      "cycleDays": 180,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "이유식보관용기",
@@ -9369,7 +9342,7 @@
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "이유식스푼",
@@ -9378,7 +9351,7 @@
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "이유식죽",
@@ -9419,7 +9392,7 @@
     {
       "name": "젖병세정제",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9455,11 +9428,11 @@
     {
       "name": "턱받이",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 90,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "특수분유",
@@ -9473,7 +9446,7 @@
     {
       "name": "팬티형기저귀",
       "role": "BABY",
-      "cycleDays": 30,
+      "cycleDays": 365,
       "location": "LIVING",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9588,6 +9561,15 @@
       "mode": "EXPIRY"
     },
     {
+      "name": "굴",
+      "role": "MEAT_SEAFOOD",
+      "cycleDays": 2,
+      "location": "FRIDGE",
+      "aliases": [],
+      "addedAt": "2026-12-25",
+      "mode": "EXPIRY"
+    },
+    {
       "name": "굴비",
       "role": "MEAT_SEAFOOD",
       "cycleDays": 2,
@@ -9626,7 +9608,7 @@
     {
       "name": "냉동낙지",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9635,7 +9617,7 @@
     {
       "name": "냉동문어",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9644,7 +9626,7 @@
     {
       "name": "냉동새우살",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9653,7 +9635,7 @@
     {
       "name": "냉동조개살",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9800,7 +9782,7 @@
     {
       "name": "대창",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9827,7 +9809,7 @@
     {
       "name": "도가니",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -9948,7 +9930,7 @@
     {
       "name": "막창",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10077,7 +10059,7 @@
     {
       "name": "새우",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [
         "흰다리새우"
@@ -10149,7 +10131,7 @@
     {
       "name": "양갈비",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10158,7 +10140,7 @@
     {
       "name": "양고기",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10203,7 +10185,7 @@
     {
       "name": "염통",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10230,7 +10212,7 @@
     {
       "name": "오리고기",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 3,
+      "cycleDays": 90,
       "location": "FREEZER",
       "aliases": [
         "오리",
@@ -10242,7 +10224,7 @@
     {
       "name": "오리로스",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10251,7 +10233,7 @@
     {
       "name": "오리주물럭",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10260,7 +10242,7 @@
     {
       "name": "오징어",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -10269,7 +10251,7 @@
     {
       "name": "우곱창",
       "role": "MEAT_SEAFOOD",
-      "cycleDays": 30,
+      "cycleDays": 180,
       "location": "FREEZER",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -10592,15 +10574,6 @@
       "role": "SEASONING",
       "cycleDays": 365,
       "location": "ROOM",
-      "aliases": [],
-      "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
-    },
-    {
-      "name": "굴",
-      "role": "SEASONING",
-      "cycleDays": 2,
-      "location": "FRIDGE",
       "aliases": [],
       "addedAt": "2026-12-25",
       "mode": "EXPIRY"
@@ -11720,7 +11693,7 @@
     {
       "name": "설거지비누",
       "role": "KITCHEN_GOODS",
-      "cycleDays": 60,
+      "cycleDays": 365,
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -11758,7 +11731,7 @@
     {
       "name": "식기세척기세제",
       "role": "KITCHEN_GOODS",
-      "cycleDays": 60,
+      "cycleDays": 365,
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -11920,7 +11893,7 @@
     {
       "name": "주방세제",
       "role": "KITCHEN_GOODS",
-      "cycleDays": 60,
+      "cycleDays": 365,
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -11966,7 +11939,7 @@
     {
       "name": "키친타월",
       "role": "KITCHEN_GOODS",
-      "cycleDays": 45,
+      "cycleDays": 365,
       "location": "KITCHEN",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -12407,7 +12380,7 @@
     {
       "name": "펑크수리제",
       "role": "VEHICLE",
-      "cycleDays": 60,
+      "cycleDays": 365,
       "location": "CAR",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -12480,6 +12453,24 @@
       "name": "근대",
       "role": "VEGETABLE",
       "cycleDays": 7,
+      "location": "FRIDGE",
+      "aliases": [],
+      "addedAt": "2026-12-25",
+      "mode": "EXPIRY"
+    },
+    {
+      "name": "김장무",
+      "role": "VEGETABLE",
+      "cycleDays": 14,
+      "location": "FRIDGE",
+      "aliases": [],
+      "addedAt": "2026-12-25",
+      "mode": "EXPIRY"
+    },
+    {
+      "name": "김장배추",
+      "role": "VEGETABLE",
+      "cycleDays": 14,
       "location": "FRIDGE",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13097,6 +13088,15 @@
       "mode": "EXPIRY"
     },
     {
+      "name": "절임배추",
+      "role": "VEGETABLE",
+      "cycleDays": 5,
+      "location": "FRIDGE",
+      "aliases": [],
+      "addedAt": "2026-12-25",
+      "mode": "EXPIRY"
+    },
+    {
       "name": "쪽파",
       "role": "VEGETABLE",
       "cycleDays": 14,
@@ -13321,7 +13321,7 @@
     {
       "name": "고체샴푸",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13330,11 +13330,11 @@
     {
       "name": "귀이개",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "나이아신아마이드세럼",
@@ -13420,7 +13420,7 @@
     {
       "name": "두피스케일러",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13429,7 +13429,7 @@
     {
       "name": "드라이샴푸",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13451,12 +13451,12 @@
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "때비누",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13465,11 +13465,11 @@
     {
       "name": "때수건",
       "role": "BEAUTY",
-      "cycleDays": 180,
+      "cycleDays": 90,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "레티놀세럼",
@@ -13504,7 +13504,7 @@
     {
       "name": "렌즈세정액",
       "role": "BEAUTY",
-      "cycleDays": 60,
+      "cycleDays": 180,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -13524,7 +13524,7 @@
     {
       "name": "린스",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -13607,7 +13607,7 @@
     {
       "name": "마스카라",
       "role": "BEAUTY",
-      "cycleDays": 365,
+      "cycleDays": 90,
       "location": "VANITY",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13654,11 +13654,11 @@
     {
       "name": "메이크업스펀지",
       "role": "BEAUTY",
-      "cycleDays": 365,
+      "cycleDays": 90,
       "location": "VANITY",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "메이크업픽서",
@@ -13685,12 +13685,12 @@
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "면도크림",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13717,7 +13717,7 @@
     {
       "name": "바디미스트",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13726,7 +13726,7 @@
     {
       "name": "바디스크럽",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13735,7 +13735,7 @@
     {
       "name": "바디오일",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13744,7 +13744,7 @@
     {
       "name": "바디워시",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -13753,7 +13753,7 @@
     {
       "name": "바디크림",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13807,7 +13807,7 @@
     {
       "name": "비누",
       "role": "BEAUTY",
-      "cycleDays": 120,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -13816,7 +13816,7 @@
     {
       "name": "비듬샴푸",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -13856,7 +13856,7 @@
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "샤워타월",
@@ -13865,12 +13865,12 @@
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "샴푸",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-17",
@@ -13954,7 +13954,7 @@
         "타월"
       ],
       "addedAt": "2026-12-17",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "수딩젤",
@@ -14006,7 +14006,7 @@
     {
       "name": "쉐이빙폼",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14141,16 +14141,16 @@
     {
       "name": "안경닦이",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 180,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "안경세척제",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14168,7 +14168,7 @@
     {
       "name": "애프터셰이브",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14204,11 +14204,11 @@
     {
       "name": "욕실화",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
-      "mode": "EXPIRY"
+      "mode": "CYCLE"
     },
     {
       "name": "워시오프팩",
@@ -14222,7 +14222,7 @@
     {
       "name": "의치세정제",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14249,7 +14249,7 @@
     {
       "name": "제모크림",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14453,7 +14453,7 @@
     {
       "name": "트리트먼트",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14462,7 +14462,7 @@
     {
       "name": "틀니세정제",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14579,7 +14579,7 @@
     {
       "name": "핸드솝",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14606,7 +14606,7 @@
     {
       "name": "헤어세럼",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14615,7 +14615,7 @@
     {
       "name": "헤어스프레이",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14624,7 +14624,7 @@
     {
       "name": "헤어오일",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14633,7 +14633,7 @@
     {
       "name": "헤어왁스",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14642,7 +14642,7 @@
     {
       "name": "헤어젤",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14651,7 +14651,7 @@
     {
       "name": "헤어토닉",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14660,7 +14660,7 @@
     {
       "name": "헤어팩",
       "role": "BEAUTY",
-      "cycleDays": 90,
+      "cycleDays": 365,
       "location": "BATH",
       "aliases": [],
       "addedAt": "2026-12-25",
@@ -14669,7 +14669,7 @@
     {
       "name": "화장솜",
       "role": "BEAUTY",
-      "cycleDays": 60,
+      "cycleDays": 365,
       "location": "VANITY",
       "aliases": [
         "코튼"
